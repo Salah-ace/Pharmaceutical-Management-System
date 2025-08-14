@@ -1,0 +1,54 @@
+[2025-08-14 06:56:42] [INFO] Warehouse system started.
+[2025-08-14 06:57:51] [INFO] Inserted new batch: A123
+[2025-08-14 10:17:25] [INFO] Warehouse system started.
+[2025-08-14 13:33:25] [INFO] Warehouse system started.
+[2025-08-14 13:34:14] [INFO] Inserted new batch: A123
+[2025-08-14 13:35:05] [INFO] Successfully serialized batches to Lane.csv
+[2025-08-14 14:04:27] [INFO] Warehouse system started.
+[2025-08-14 14:04:48] [INFO] Displayed all batches.
+[2025-08-14 14:05:31] [INFO] Inserted new batch: AP099
+[2025-08-14 14:05:43] [INFO] Temperature monitoring started.
+[2025-08-14 14:06:28] [ERROR] Temperature discrepancy detected in batch AP099!
+[2025-08-14 14:09:28] [ERROR] Temperature discrepancy detected in batch AP099!
+[2025-08-14 14:09:53] [ERROR] Temperature discrepancy detected in batch AP099!
+[2025-08-14 14:10:18] [INFO] Temperature monitoring stopped.
+[2025-08-14 14:12:30] [INFO] Temperature monitoring started.
+[2025-08-14 14:15:01] [INFO] Inserted new batch: AL90
+[2025-08-14 14:15:25] [INFO] Temperature monitoring stopped.
+[2025-08-14 14:15:37] [INFO] Temperature monitoring started.
+[2025-08-14 14:16:28] [INFO] Successfully serialized batches to Lane.csv
+[2025-08-14 14:17:57] [ERROR] Temperature discrepancy detected in batch AP099!
+[2025-08-14 14:18:52] [ERROR] Temperature discrepancy detected in batch AP099!
+[2025-08-14 14:19:32] [ERROR] Temperature discrepancy detected in batch AL90!
+[2025-08-14 14:21:33] [ERROR] Temperature discrepancy detected in batch AL90!
+[2025-08-14 14:22:41] [INFO] Warehouse system started.
+[2025-08-14 14:23:20] [INFO] Inserted new batch: AL034
+[2025-08-14 14:23:26] [INFO] Temperature monitoring started.
+[2025-08-14 14:24:01] [INFO] Temperature monitoring stopped.
+[2025-08-14 14:24:39] [INFO] Successfully serialized batches to Lane.csv
+[2025-08-14 14:28:09] [INFO] Warehouse system started.
+[2025-08-14 14:28:48] [INFO] Inserted new batch: AL145
+[2025-08-14 14:28:58] [INFO] Temperature monitoring started.
+[2025-08-14 14:28:58] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:30:03] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:31:18] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:32:43] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:34:03] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:34:13] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:35:33] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:36:13] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:36:18] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:36:53] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:37:23] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:37:43] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:37:53] [ERROR] Temperature discrepancy detected in batch AL145!
+[2025-08-14 14:38:28] [INFO] Warehouse system started.
+[2025-08-14 14:39:02] [INFO] Inserted new batch: LK909
+[2025-08-14 14:39:37] [ERROR] Cannot trigger a report. Temperature monitor is not running.
+[2025-08-14 14:46:39] [INFO] Warehouse system started.
+[2025-08-14 14:47:20] [INFO] Inserted new batch: CSS9
+[2025-08-14 14:47:57] [ERROR] Cannot trigger a report. Temperature monitor is not running.
+[2025-08-14 14:49:24] [INFO] Displayed all batches.
+[2025-08-14 14:51:21] [INFO] Warehouse system started.
+[2025-08-14 14:51:52] [ERROR] Cannot trigger a report. Temperature monitor is not running.
+[2025-08-14 14:52:38] [WARNING] Failed to report issue. Batch ID CSS9 not found.
